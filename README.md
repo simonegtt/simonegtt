@@ -19,7 +19,7 @@
 
 ---
 
-## whoami
+## $ whoami
 
 ```bash
 $ cat /etc/profile.d/simonegtt.sh
@@ -31,7 +31,7 @@ CURRENTLY="Breaking things in a controlled environment"
 
 ---
 
-## Stack
+## $ ls /stack
 
 | Layer | Tools |
 |---|---|
@@ -44,7 +44,7 @@ CURRENTLY="Breaking things in a controlled environment"
 
 ---
 
-## Stats
+## $ ls /stats
 
 <div align="center">
 
@@ -54,7 +54,7 @@ CURRENTLY="Breaking things in a controlled environment"
 
 ---
 
-## Contact
+## $ cat contact
 
 ```bash
 $ finger simonegtt
