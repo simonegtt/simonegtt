@@ -1,16 +1,66 @@
-## Hi there 👋
+<!-- ============================================================
+     simonegtt — GitHub Profile README
+     ============================================================ -->
 
-<!--
-**simonegtt/simonegtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+```
+███████╗██╗███╗   ███╗ ██████╗ ███╗   ██╗███████╗ ██████╗ ████████╗████████╗
+██╔════╝██║████╗ ████║██╔═══██╗████╗  ██║██╔════╝██╔════╝ ╚══██╔══╝╚══██╔══╝
+███████╗██║██╔████╔██║██║   ██║██╔██╗ ██║█████╗  ██║  ███╗   ██║      ██║   
+╚════██║██║██║╚██╔╝██║██║   ██║██║╚██╗██║██╔══╝  ██║   ██║   ██║      ██║   
+███████║██║██║ ╚═╝ ██║╚██████╔╝██║ ╚████║███████╗╚██████╔╝   ██║      ██║   
+╚══════╝╚═╝╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝ ╚═════╝    ╚═╝      ╚═╝   
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**`Hardware Technician — or "Linux Sysadmin" if you need a label`**
+
+</div>
+
+---
+
+## whoami
+
+```bash
+$ cat /etc/profile.d/simonegtt.sh
+
+NAME="Simone"
+ROLE="Hardware Technician & Linux Sysadmin"
+CURRENTLY="Breaking things in a controlled environment"
+```
+
+---
+
+## Stack
+
+| Layer | Tools |
+|---|---|
+| **OS** | Linux (the only answer) |
+| **Distro** | Red Hat - CentOS - Rocky Linux - Fedora |
+| **Shell** | Bash - PowerShell |
+| **Automation** | C - Go |
+| **Hardware** | Lenovo - Fujitsu |
+| **Network** | Zyxel |
+
+---
+
+## Stats
+
+<div align="center">
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=simonegtt&layout=compact&theme=dark&title_color=FFD700&text_color=ffffff&bg_color=0d0d0d&border_color=FFD700)
+
+</div>
+
+---
+
+## Contact
+
+```bash
+$ finger simonegtt
+
+# Web:      https://simonegtt.github.io/
+# LinkedIn: https://www.linkedin.com/in/simone-gottardi-99ab93300
+```
+
+---
