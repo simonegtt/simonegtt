@@ -54,10 +54,10 @@ CURRENTLY="Breaking things in a controlled environment"
 
 ---
 
-## $ cat contact
+## $ ls /contacts
 
 ```bash
-$ finger simonegtt
+$ cat simonegtt
 
 # Web:      https://simonegtt.github.io/
 # LinkedIn: https://www.linkedin.com/in/simone-gottardi-99ab93300
