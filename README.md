@@ -36,10 +36,9 @@
 
 ## $ ls /contacts
 
+Web:
 ```bash
-$ cat simonegtt
-
-# Web:      https://simonegtt.github.io/
+https://simonegtt.github.io/
 ```
 
 ---
