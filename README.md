@@ -13,8 +13,6 @@
 ╚══════╝╚═╝╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝ ╚═════╝    ╚═╝      ╚═╝   
 ```
 
-**`Hardware Technician — or "Linux Sysadmin" if you need a label`**
-
 </div>
 
 ---
